@@ -1,6 +1,6 @@
 [build]
   publish = "."
-  command = ""   # kosongkan kalau proyek statis, isi "npm run build" kalau pakai framework
+  command = ""
 
 [[redirects]]
   from = "/api/*"
